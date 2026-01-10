@@ -230,7 +230,10 @@ class Bat extends Creature {
                     entityList.splice(indexToDelete, 1);
                     break;
                 case `stairs`:
-                    gameEngine.gameOver('The Bat beat you! You lose!')
+                    if (this.coins >= 3) {
+                        gameEngine.gameOver('The Bat beat you! You lose!')
+                    }
+
             }
         }
 
