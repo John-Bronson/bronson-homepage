@@ -432,4 +432,9 @@ class GameEngine {
 // TODO: Bat needs to handle situation where no coins are left
 // TODO: Fully encapsulate game state into GameEngine class
 
-export const gameEngine = new GameEngine();
+let gameEngine: GameEngine;
+export function initGame(): void {
+    gameEngine = new GameEngine();
+}
+
+// export const gameEngine = new GameEngine();
