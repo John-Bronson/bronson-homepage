@@ -419,7 +419,7 @@ class GameEngine {
         }
     }
 
-    public gameOver(result: text) {
+    public gameOver(result: string) {
         this.gameOverMessage = result;
         this.GameState = GameState.END;
         this.endGame('');
